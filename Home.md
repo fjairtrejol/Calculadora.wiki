@@ -1,0 +1,2 @@
+Welcome to the Calculadora wiki!
+Este codigo nos ayudo a crear un programa con la finalidad de facilitar la creacion de una calculadora, que nos ayudara a calular sumas, restas, multiplicaciones y divisones 
